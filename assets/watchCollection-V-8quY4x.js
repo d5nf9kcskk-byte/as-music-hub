@@ -1,1 +1,0 @@
-import{f as e}from"./firebase-v7nY9oeG.js";import{ar as t,or as n}from"./useDirectors-RNWlWxT1.js";function r(r,i,a,o,s){let c=!0,l,u=()=>{},d=()=>{c&&(u=e(r,e=>{n(i),a(e),o?.()},()=>{t(i),s?.(),o?.(),c&&(l=setTimeout(d,3e3))}))};return d(),()=>{c=!1,l&&clearTimeout(l),u()}}export{r as t};

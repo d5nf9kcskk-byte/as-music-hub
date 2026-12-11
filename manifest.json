@@ -10,7 +10,7 @@
     "standalone",
     "minimal-ui"
   ],
-  "background_color": "#f6f7f9",
+  "background_color": "#503593",
   "theme_color": "#503593",
   "orientation": "any",
   "lang": "en",
@@ -52,8 +52,8 @@
   ],
   "shortcuts": [
     {
-      "name": "Calendar",
-      "url": "/as-music-hub/calendar",
+      "name": "My page",
+      "url": "/as-music-hub/director",
       "icons": [
         {
           "src": "/as-music-hub/asyo-icon-192.png",
@@ -63,8 +63,8 @@
       ]
     },
     {
-      "name": "Music",
-      "url": "/as-music-hub/repertoire",
+      "name": "Calendar",
+      "url": "/as-music-hub/calendar",
       "icons": [
         {
           "src": "/as-music-hub/asyo-icon-192.png",

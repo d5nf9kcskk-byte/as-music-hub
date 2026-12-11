@@ -3,7 +3,7 @@
   "short_name": "Alpharetta",
   "description": "Schedules, services, personnel, contracts, and repertoire for the Alpharetta Symphony.",
   "id": "/as-music-hub/",
-  "start_url": "/as-music-hub/",
+  "start_url": "/as-music-hub/director",
   "scope": "/as-music-hub/",
   "display": "standalone",
   "display_override": [

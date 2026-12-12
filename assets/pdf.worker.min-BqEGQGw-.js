@@ -1,0 +1,1 @@
+var e=`/as-music-hub/assets/pdf.worker.min-BmVo14Nb.mjs`;export{e as t};
